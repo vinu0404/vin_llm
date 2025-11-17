@@ -2,7 +2,7 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+/Byte_Pair_Encoding.ipynb
 # C extensions
 *.so
 
